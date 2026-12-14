@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Лабораторная работа № 6. Основы JavaScript</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Основы JavaScript</h1>
+  <p class="subtitle">Лабораторная работа № 6. Введите значения и нажмите «Выполнить» — функции считают данные и выводят результат.</p>
+
+  <section class="task">
+    <h2>1. Возведение в степень — pow(x, n)</h2>
+    <p class="desc">x в степени n (n — натуральное), без оператора ** и Math.pow.</p>
+    <div class="fields">
+      <label>x <input id="pow-x" type="text" inputmode="decimal" value="2"></label>
+      <label>n <input id="pow-n" type="text" inputmode="numeric" value="10"></label>
+    </div>
+    <div class="result" id="pow-result"></div>
+  </section>
+
+  <section class="task">
+    <h2>2. Наибольший общий делитель — gcd(a, b)</h2>
+    <p class="desc">НОД двух неотрицательных целых чисел (алгоритм Евклида).</p>
+    <div class="fields">
+      <label>a <input id="gcd-a" type="text" inputmode="numeric" value="48"></label>
+      <label>b <input id="gcd-b" type="text" inputmode="numeric" value="18"></label>
+    </div>
+    <div class="result" id="gcd-result"></div>
+  </section>
+
+  <section class="task">
+    <h2>3. Наименьшая цифра — minDigit(x)</h2>
+    <p class="desc">Наименьшая цифра целого неотрицательного числа.</p>
+    <div class="fields">
+      <label>x <input id="min-x" type="text" inputmode="numeric" value="739428"></label>
+    </div>
+    <div class="result" id="min-result"></div>
+  </section>
+
+  <section class="task">
+    <h2>4. Множественное число — pluralizeRecords(n)</h2>
+    <p class="desc">Правильные формы слов в зависимости от количества записей.</p>
+    <div class="fields">
+      <label>n <input id="plural-n" type="text" inputmode="numeric" value="21"></label>
+    </div>
+    <div class="result" id="plural-result"></div>
+  </section>
+
+  <section class="task">
+    <h2>5. Числа Фибоначчи — fibb(n)</h2>
+    <p class="desc">n-ое число Фибоначчи для 0 ≤ n ≤ 1000 (F(0) = 0, F(1) = 1).</p>
+    <div class="fields">
+      <label>n <input id="fib-n" type="text" inputmode="numeric" value="100"></label>
+    </div>
+    <div class="result" id="fib-result"></div>
+  </section>
+
+  <div class="actions">
+    <button type="button" id="run">Выполнить</button>
+  </div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
